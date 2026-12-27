@@ -68,15 +68,6 @@ My work focuses on taking a problem end to end: cleaning and exploring the data,
 
 ---
 
-## GitHub Activity
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=sushant238&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0F2027" alt="Sushant's GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sushant238&layout=compact&theme=tokyonight&hide_border=true&bg_color=0F2027" alt="Most used languages" />
-
-</div>
-
 ---
 
 <div align="center">
