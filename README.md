@@ -52,6 +52,7 @@ No black boxes without evidence: if I claim a model works, I want the metric —
 | 🔐 **[AI Image & Audio Steganography](https://github.com/sushant238/stego-hamro)** | Hide confidential data inside images and audio using CNNs, autoencoders, AES encryption and DCT embedding. | Evaluated with PSNR, MSE & SSIM, plus distortion, ECC and steganalysis experiments |
 | 📈 **AI Financial Assistant** | AI analytics for stocks, crypto and forex — market, risk, news and sentiment analysis with Gemini, heatmaps and TradingView dashboards. | Turns fast-moving market noise into readable signals |
 | 🗓️ **[AI Academic Timetable Generator](https://github.com/sushant238/Academic-Timetable-using-deep-learning)** | Deep-learning and constraint-optimisation scheduling for faculty, rooms and courses. | Conflict-free timetables with validation for changes |
+| 🛍️ **[DropSus](https://github.com/sushant238/dropsus)** · [Live demo](https://dropsus.vercel.app) | Gamified blind-box and live-drop e-commerce inspired by Japanese gacha and Korean live shopping. | Spin wheel, mystery boxes, XP, quests and leaderboard — shop, play, loot |
 
 ---
 
@@ -92,6 +93,7 @@ No black boxes without evidence: if I claim a model works, I want the metric —
 
 ## 🌟 2026 Highlights
 
+- 🛍️ Launched **[DropSus](https://dropsus.vercel.app)**, a gamified blind-box e-commerce store, live on Vercel
 - 🚀 Built and published **Stego-Hamro**, an end-to-end image & audio steganography research platform
 - 🎪 Conceptualised and organised **Defence Tech Expo 2026** — **30 teams from 200+ registrations** across India, with demonstrations evaluated by experts from **BEL and DRDO**
 - 🧑‍🤝‍🧑 Coordinating student teams, faculty and external stakeholders as ASTRA's Treasurer & Technical Coordinator
