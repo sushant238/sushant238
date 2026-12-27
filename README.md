@@ -33,7 +33,7 @@ Most people see a dataset, an image, or a timetable. I see a signal hiding in no
 ## 🧭 How I Work
 
 ```mermaid
-flowchart LR
+flowchart TD
     A["🧹 Clean the data"] --> B["🔍 Explore & visualise"]
     B --> C["🤖 Model / build the system"]
     C --> D["📏 Evaluate honestly"]
