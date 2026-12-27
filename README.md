@@ -118,6 +118,53 @@ Steganography is the art of hiding a message so well that nobody knows a message
 
 ---
 
+## 🎮 Play: Snake vs. My Contributions
+
+Watch the snake eat its way through my GitHub contribution graph — it regenerates every day, so every commit becomes food. 🐍
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sushant238/sushant238/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sushant238/sushant238/output/github-contribution-grid-snake.svg" />
+  <img alt="Animated snake eating Sushant's GitHub contribution graph" src="https://raw.githubusercontent.com/sushant238/sushant238/output/github-contribution-grid-snake.svg" />
+</picture>
+
+</div>
+
+### 🕵️ Mini-game: Find the Hidden Signal
+
+One of these three carriers hides a secret message. Pick one **before** opening it — steganography rules apply, no peeking at all three first. 👀
+
+<details>
+<summary>🖼️ Carrier A — a quiet landscape photo</summary>
+
+<br/>
+
+Nothing here but pixels and good intentions. The signal is elsewhere — try again.
+
+</details>
+
+<details>
+<summary>🎵 Carrier B — an innocent audio clip</summary>
+
+<br/>
+
+🎉 **You found it!** The secret was hidden in the audio all along — exactly the kind of trick my [steganography project](https://github.com/sushant238/stego-hamro) builds and detects. Signal, not noise.
+
+</details>
+
+<details>
+<summary>📊 Carrier C — a very serious spreadsheet</summary>
+
+<br/>
+
+Only numbers, and for once they are exactly what they seem. The signal is elsewhere — try again.
+
+</details>
+
+---
+
 ## 📈 GitHub Activity
 
 <div align="center">
